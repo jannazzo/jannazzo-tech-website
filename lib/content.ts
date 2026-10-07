@@ -4,7 +4,7 @@ export const MAILTO = `mailto:${EMAIL}`;
 export const site = {
   name: "Jannazzo Tech",
   legalName: "Jannazzo Tech LLC",
-  title: "Jannazzo Tech | Practical IT consulting",
+  title: "Jannazzo Tech | Practical IT Consulting",
   ownerName: "Luke Jannazzo",
   ownerUrl: "https://lukejannazzo.com",
 };
