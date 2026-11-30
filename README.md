@@ -21,5 +21,5 @@ app/
 components/
   Header.tsx  Hero.tsx  Services.tsx  Process.tsx  Contact.tsx  Footer.tsx
 lib/
-  content.ts       All copy, the email address, and the services and recent work lists
+  content.ts       All copy, the email address, and the services and example projects lists
 ```

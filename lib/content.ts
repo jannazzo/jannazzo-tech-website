@@ -35,15 +35,19 @@ export const services = {
 };
 
 export const process = {
-  eyebrow: "Recent work",
+  eyebrow: "Example projects",
   steps: [
     {
-      title: "Workspace migration",
-      body: "Moved a small business from Rackspace email to Google Workspace.",
+      title: "Email migration",
+      body: "Moving a small business from Rackspace email to Google Workspace.",
     },
     {
       title: "Nonprofit website",
-      body: "Designed and built a website for a nonprofit.",
+      body: "Designing and building a website a nonprofit can keep updated on its own.",
+    },
+    {
+      title: "Event registration",
+      body: "Setting up ticket sales, registration forms, and attendee emails for a community event.",
     },
   ],
 };
