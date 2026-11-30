@@ -4,20 +4,51 @@ export const MAILTO = `mailto:${EMAIL}`;
 export const site = {
   name: "Jannazzo Tech",
   legalName: "Jannazzo Tech LLC",
-  title: "Jannazzo Tech",
-  description:
-    "Jannazzo Tech takes on defined technology projects for small businesses and nonprofits.",
+  title: "Jannazzo Tech | Technology Projects",
 };
 
-export const intro = {
-  lead: "Jannazzo Tech takes on defined technology projects for small businesses and nonprofits.",
-  body: "That can mean moving accounts between providers, building a website, or setting up new tools. If you have a project in mind, send a short description by email.",
+export const hero = {
+  heading: "Technology projects, scoped and delivered.",
+  lede: "Jannazzo Tech takes on defined technology projects for small businesses and nonprofits. Send a short description and get back a clear plan and a fixed quote.",
+  cta: "Email about a project",
 };
 
-export const recentWork = {
-  heading: "Recent work",
+export const services = {
+  eyebrow: "Areas of work",
   items: [
-    "Rackspace to Google Workspace migration for a small business",
-    "Website design and build for a nonprofit",
+    {
+      number: "01",
+      title: "Account migrations",
+      body: "Moving email, files, and domains between providers like Google Workspace, Microsoft 365, and web hosts.",
+    },
+    {
+      number: "02",
+      title: "Websites",
+      body: "Simple, fast websites that look professional and are easy to keep updated.",
+    },
+    {
+      number: "03",
+      title: "Tools and automation",
+      body: "Choosing and setting up software, AI tools, and workflows that fit how the work already gets done.",
+    },
   ],
+};
+
+export const process = {
+  eyebrow: "Recent work",
+  steps: [
+    {
+      title: "Workspace migration",
+      body: "Moved a small business from Rackspace email to Google Workspace.",
+    },
+    {
+      title: "Nonprofit website",
+      body: "Designed and built a website for a nonprofit.",
+    },
+  ],
+};
+
+export const contact = {
+  heading: "Have a project in mind?",
+  body: "Send a short description of what you're working on, even if you're not sure it's a fit.",
 };

@@ -8,18 +8,18 @@ It's a single static page. There are no forms, API routes, or analytics. Contact
 
 - [Next.js](https://nextjs.org) (App Router) and React, in TypeScript
 - Tailwind CSS v4
-- Font via `next/font/google`: Instrument Sans
+- Fonts via `next/font/google`: Instrument Sans and IBM Plex Mono
 
 ## Project structure
 
 ```
 app/
-  layout.tsx       Font, metadata, base <body>
-  page.tsx         The page
+  layout.tsx       Fonts, metadata, base <body>
+  page.tsx         Composes the sections
   globals.css      Tailwind import and color/font tokens
   icon.svg         Favicon
 components/
-  Footer.tsx
+  Header.tsx  Hero.tsx  Services.tsx  Process.tsx  Contact.tsx  Footer.tsx
 lib/
-  content.ts       All copy, the email address, and the recent work list
+  content.ts       All copy, the email address, and the services and recent work lists
 ```
