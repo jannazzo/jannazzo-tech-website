@@ -7,7 +7,7 @@ export default function Services() {
         <h2 className="mb-12 font-mono text-[15px] font-medium uppercase tracking-[0.08em] text-ink-subtle">
           {services.eyebrow}
         </h2>
-        <div className="grid grid-cols-[repeat(auto-fit,minmax(min(260px,100%),1fr))] gap-12">
+        <div className="grid grid-cols-1 gap-12 sm:grid-cols-2">
           {services.items.map((item) => (
             <div key={item.number} className="flex flex-col gap-3">
               <span className="font-mono text-[13px] text-accent">{item.number}</span>

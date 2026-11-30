@@ -33,23 +33,13 @@ export const services = {
     },
     {
       number: "04",
-      title: "Workflow automation",
-      body: "Connecting the tools a business already uses so routine tasks run on their own.",
-    },
-    {
-      number: "05",
       title: "Systems setup",
       body: "Setting up shared drives, accounts, and permissions so a team can work from one place.",
-    },
-    {
-      number: "06",
-      title: "Custom tools",
-      body: "Small scripts and internal tools for jobs that off-the-shelf software doesn't cover.",
     },
   ],
 };
 
 export const contact = {
   heading: "Have a project in mind?",
-  body: "Send a short description of what you need help with, even if you're not sure it's a fit.",
+  body: "Send a short description of what you need help with.",
 };
