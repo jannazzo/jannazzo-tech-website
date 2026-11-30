@@ -1,6 +1,6 @@
 # Jannazzo Tech website
 
-Website for Jannazzo Tech LLC, which takes on defined technology projects for small businesses and nonprofits.
+Website for Jannazzo Tech LLC, which takes on defined technology projects for small businesses.
 
 It's a single static page. There are no forms, API routes, or analytics. Contact is by email only: info@jannazzo.tech.
 
