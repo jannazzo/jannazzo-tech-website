@@ -14,40 +14,37 @@ export const hero = {
 };
 
 export const services = {
-  eyebrow: "Areas of work",
+  eyebrow: "Example projects",
   items: [
     {
       number: "01",
-      title: "Account migrations",
-      body: "Moving email, files, and domains between providers like Google Workspace, Microsoft 365, and web hosts.",
-    },
-    {
-      number: "02",
-      title: "Websites",
-      body: "Simple, fast websites that look professional and are easy to keep updated.",
-    },
-    {
-      number: "03",
-      title: "Tools and automation",
-      body: "Choosing and setting up software, AI tools, and workflows that fit how the work already gets done.",
-    },
-  ],
-};
-
-export const process = {
-  eyebrow: "Example projects",
-  steps: [
-    {
       title: "Email migration",
       body: "Moving a small business from Rackspace email to Google Workspace.",
     },
     {
+      number: "02",
       title: "Nonprofit website",
       body: "Designing and building a website a nonprofit can keep updated on its own.",
     },
     {
+      number: "03",
       title: "Event registration",
       body: "Setting up ticket sales, registration forms, and attendee emails for a community event.",
+    },
+    {
+      number: "04",
+      title: "AI tools",
+      body: "Choosing and setting up AI tools that fit how a team already works.",
+    },
+    {
+      number: "05",
+      title: "Workflow automation",
+      body: "Connecting forms, spreadsheets, and email so routine tasks run on their own.",
+    },
+    {
+      number: "06",
+      title: "Event video",
+      body: "Organizing recordings, transcripts, and clips after an event so they're ready to share.",
     },
   ],
 };
