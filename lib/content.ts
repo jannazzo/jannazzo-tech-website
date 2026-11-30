@@ -4,57 +4,42 @@ export const MAILTO = `mailto:${EMAIL}`;
 export const site = {
   name: "Jannazzo Tech",
   legalName: "Jannazzo Tech LLC",
-  title: "Jannazzo Tech | Practical IT Consulting",
-  ownerName: "Luke Jannazzo",
-  ownerUrl: "https://lukejannazzo.com",
+  title: "Jannazzo Tech | Technology Projects",
 };
 
 export const hero = {
-  heading: "Practical tech help, without the agency overhead.",
-  lede: "Jannazzo Tech is a consultancy helping individuals and local businesses with account migrations, sensible AI adoption, and clean, simple websites. No retainers, no upsells. Just the work you need.",
+  heading: "Technology projects, scoped and delivered.",
+  lede: "Jannazzo Tech takes on defined technology projects for small businesses. Send a short description and get back a clear plan and a fixed quote.",
   cta: "Email about a project",
 };
 
 export const services = {
-  eyebrow: "What we help with",
+  eyebrow: "Example projects",
   items: [
     {
       number: "01",
       title: "Account migrations",
-      body: "Moving email, files, and domains between providers, like Google Workspace, Microsoft 365, and web hosts, without losing anything along the way.",
+      body: "Moving email, files, and accounts from one provider to another.",
     },
     {
       number: "02",
-      title: "AI implementations",
-      body: "Honest advice on where AI tools can save you time, then setting them up properly. If AI isn't the right fit, we'll say so.",
+      title: "Websites",
+      body: "Designing and building a website that's simple to keep updated.",
     },
     {
       number: "03",
-      title: "Website design",
-      body: "Simple, fast websites for small businesses that load quickly, look professional, and are easy to keep updated.",
-    },
-  ],
-};
-
-export const process = {
-  eyebrow: "How it works",
-  steps: [
-    {
-      title: "Send an email",
-      body: "Describe what you're trying to do in a sentence or two. No intake forms, no scheduling links.",
+      title: "AI tools",
+      body: "Choosing and setting up AI tools that fit how a business already works.",
     },
     {
-      title: "Get a straight answer",
-      body: "You'll get a plain-language plan and a fixed quote. If it's a ten-minute fix, we'll just tell you how to do it.",
-    },
-    {
-      title: "Work gets done",
-      body: "Most projects wrap up in days, not months. You get documentation so you're never locked in.",
+      number: "04",
+      title: "Systems setup",
+      body: "Setting up shared drives, accounts, and permissions so a team can work from one place.",
     },
   ],
 };
 
 export const contact = {
-  heading: "Have something in mind? Just send an email.",
-  body: "Tell us what you're working on, even if you're not sure it's something we can help with.",
+  heading: "Have a project in mind?",
+  body: "Send a short description of what you need help with.",
 };
