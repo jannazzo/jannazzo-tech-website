@@ -9,14 +9,12 @@ export default function Hero() {
       <p className="mt-7 max-w-[560px] text-pretty text-[19px] leading-[1.65] text-ink-muted">
         {hero.lede}
       </p>
-      <div className="mt-10 flex flex-wrap items-center gap-[18px]">
-        <a
-          href={MAILTO}
-          className="inline-block rounded-lg bg-primary px-[26px] py-[13px] text-base font-medium text-bg transition-colors duration-150 ease-in-out hover:bg-primary-hover"
-        >
-          {hero.cta}
-        </a>
-      </div>
+      <a
+        href={MAILTO}
+        className="mt-10 inline-block rounded-lg bg-primary px-[26px] py-[13px] text-base font-medium text-bg transition-colors duration-150 ease-in-out hover:bg-primary-hover"
+      >
+        {hero.cta}
+      </a>
     </section>
   );
 }

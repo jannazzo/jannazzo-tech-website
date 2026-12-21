@@ -10,7 +10,7 @@ export default function Contact() {
         <p className="max-w-[480px] text-pretty text-[17px] text-dark-body">{contact.body}</p>
         <a
           href={MAILTO}
-          className="mt-3 border-b border-[#45607D] pb-1 font-mono text-[clamp(17px,2.5vw,22px)] text-dark-link transition-[color,border-color] duration-150 ease-in-out hover:border-dark-link hover:text-dark-link-hover"
+          className="mt-1 inline-flex min-h-11 items-center underline decoration-[#45607D] underline-offset-8 font-mono text-[clamp(17px,2.5vw,22px)] text-dark-link transition-colors duration-150 ease-in-out hover:decoration-dark-link hover:text-dark-link-hover"
         >
           {EMAIL}
         </a>

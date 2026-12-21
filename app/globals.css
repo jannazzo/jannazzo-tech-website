@@ -6,14 +6,12 @@
   --color-border: #e4e9ee;
   --color-ink: #1a2433;
   --color-ink-muted: #4d5b6c;
-  --color-ink-subtle: #6b7889;
   --color-accent: #44688f;
   --color-primary: #2e4a68;
   --color-primary-hover: #233a53;
   --color-dark: #1f2d3d;
   --color-dark-heading: #f5f7f9;
   --color-dark-body: #9dacbd;
-  --color-dark-muted: #76879b;
   --color-dark-link: #8fb4d9;
   --color-dark-link-hover: #c3daf0;
   --font-sans: var(--font-instrument-sans), Helvetica, Arial, sans-serif;
@@ -37,10 +35,6 @@ body {
 
 ::selection {
   background: #d5e2f0;
-}
-
-a {
-  text-decoration: none;
 }
 
 a:focus-visible {
